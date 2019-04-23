@@ -1,4 +1,10 @@
-The Advanced Columns block provides you with a powerful and flexible grid system to help you quickly build out custom page designs. 
+## Getting started with the Advanced Column block
+
+The Advanced Columns block provides you with a powerful, flexible, responsive grid system to help you quickly build out custom page designs. Each column has options for margins, paddings, colors and more to easily achieve layouts that were once difficult to do in WordPress. 
+
+To kick things off, let's create a column layout to get a feel for what's possible with this amazing block.
+
+[![Advanced Column Demo Video](https://d1c0hjomoutdrw.cloudfront.net/items/2a310c16183g0h2e1l2e/ab-doc-column-video.jpg)](https://cl.ly/d18381950f39)
 
 ## Adding the Advanced Columns block to your post or page
 
@@ -41,18 +47,3 @@ Each individual column also has a set of settings that can be adjusted.
 - **Vertical Alignment** - When an individual column is selected, the toolbar will display vertical alignment options that let you vertically align the column to the top, center, or bottom of the container. This is helpful when you want your column content to be vertically aligned together. 
 
 ![Vertical Alignment](https://d1c0hjomoutdrw.cloudfront.net/items/280Q3U3H1c2q042I0p3o/ab-doc-column-vertical.jpg)
-
-## Creating layouts with the Advanced Column block
-
-The Advanced Column block can be a very powerful tool for quickly creating advanced layouts. By nesting columns together, you can take advantage of container margins, paddings, colors and more to easily achieve layouts that were once difficult to do in WordPress. Let's create a nested column layout to get a feel for what's possible with this block. 
-
-// Add a video showing how to work with nested columns
-
-1. Add the Advanced Column block and choose the 1 Column option. This will give us a nice container with settings around the layout we're going to build.
-2. Add an H2 title block and a paragraph text block for a sub-title.
-3. Add another Advanced Column block, but this time, we'll choose the 4 Column option and the equal width layout and then add content to each individual column.
-4. Now we can use the Block Navigation button to select the column containers and individual columns to adjust the settings as needed. 
-
-## Create a full-width page section with an inside width
-
-The full-width layout with constrained-width content is a very popular look for homepages and landing pages. Here, we'll show you how to easily create this with the Advanced Column block!

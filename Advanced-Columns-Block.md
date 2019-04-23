@@ -2,7 +2,7 @@
 
 The Advanced Columns block provides you with a powerful, flexible, responsive grid system to help you quickly build out custom page designs. Each column has options for margins, paddings, colors and more to easily achieve layouts that were once difficult to do in WordPress. 
 
-To kick things off, let's create a column layout to get a feel for what's possible with this amazing block.
+To kick things off, let's create a column layout in the following video to get a feel for what's possible with this amazing block.
 
 [![Advanced Column Demo Video](https://d1c0hjomoutdrw.cloudfront.net/items/2a310c16183g0h2e1l2e/ab-doc-column-video.jpg)](https://cl.ly/d18381950f39)
 

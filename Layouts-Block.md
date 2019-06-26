@@ -39,32 +39,35 @@ function my_custom_section() {
 
 	atomic_blocks_register_layout_component(
 		[
-			// 'type' defines the type of component you're registering. Supported types are 'section' and 'layout'.
 			'type'     => 'section',
-			// 'key' is a unique identifier for this Section/Layout. Must be unique and can only contain lowercase letters, numbers, and the underscore character.
 			'key'      => 'my_custom_notice_section',
-			// The display friendly name for the Section/Layout.
 			'name'     => 'Custom Notice',
-			// The block content that makes up the Section/Layout.
 			'content'  => "<!-- wp:atomic-blocks/ab-notice {\"noticeTitle\":\"Notice!\",\"noticeBackgroundColor\":\"#209cef\",\"noticeFontSize\":22} --><div style=\"color:#32373c;background-color:#209cef\" class=\"wp-block-atomic-blocks-ab-notice ab-font-size-22 ab-block-notice\" data-id=\"520f9b\"><div class=\"ab-notice-title\" style=\"color:#fff\"><p>Notice!</p></div><div class=\"ab-notice-text\" style=\"border-color:#209cef\"><p>You've been informed.</p></div></div><!-- /wp:atomic-blocks/ab-notice -->",
-			// The category or categories the Section/Layout is assigned to.
 			'category' => [
 				'notice',
 				'another',
 				],
-			// Keywords are used when searching for Sections/Layouts in the Library.
 			'keywords' => [
 				'notice',
 				'attention',
 				'message',
 			],
-			// The thumbnail image that is displayed in the Library.
 			'image'    => 'https://yoursite.com/screenshot-of-your-notice-section.jpg',
 		]
 	);
 }
 add_action( 'plugins_loaded', 'my_custom_section' );
 ```
+**Required data for creating custom Sections and Layouts**
+The following data is required:
+- `type`: Defines the type of component you're registering. Supported types are 'section' and 'layout'.
+- `key` A unique identifier for this Section/Layout. Must be unique and can only contain lowercase letters, numbers, and the underscore character.
+- `name`: The display-friendly name for the Section/Layout show in the Library.
+- `content`: The block content that makes up the Section/Layout.
+- `category`: The category or categories the Section/Layout is assigned to.
+- `keywords`: Keywords are used when searching for Sections/Layouts in the Library.
+- `image`: The thumbnail image that is displayed in the Library.
+
 **Formatting Content for custom Sections and Layouts**
 WordPress requires the content be formatted in a specific way, and this format isn't very easy to read for humans. Here's how you do it:
 - Create the content you want to add to the Library.

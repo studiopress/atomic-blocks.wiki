@@ -58,7 +58,7 @@ function my_custom_section() {
 }
 add_action( 'plugins_loaded', 'my_custom_section' );
 ```
-####Required data for creating custom Sections and Layouts
+#### Required data for creating custom Sections and Layouts
 The following data is required:
 - `type`: Defines the type of component you're registering. Supported types are 'section' and 'layout'.
 - `key` A unique identifier for this Section/Layout. Must be unique and can only contain lowercase letters, numbers, and the underscore character.

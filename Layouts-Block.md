@@ -1,7 +1,7 @@
 # Layouts Block
 
 ## Overview of the Layouts block
-The Layouts block comes with a library of pre-designed sections and layouts to help you quickly build your site.
+The Layouts block comes with a library of pre-designed sections and layouts to help you quickly build your site. For best display of sections and layouts, be sure to use a theme like the Atomic Blocks theme, which comes with a full-width block template!
 
 ### Sections
 Sections are a collection of blocks designed in a way that they can be added to a page as part of a larger overall design. Think of them as a small piece of a larger design.

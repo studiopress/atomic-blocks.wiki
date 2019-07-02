@@ -4,13 +4,13 @@ The Advanced Columns block provides you with a powerful, flexible, responsive gr
 
 To kick things off, let's create a column layout in the following video to get a feel for what's possible with this amazing block.
 
-[![Advanced Column Demo Video](https://d1c0hjomoutdrw.cloudfront.net/items/2a310c16183g0h2e1l2e/ab-doc-column-video.jpg)](https://cl.ly/d18381950f39)
+[![Advanced Column Demo Video](https://atomicblocks.com/wp-content/uploads/2019/07/ab-doc-column-video.jpg)](https://cl.ly/d18381950f39)
 
 ## Adding the Advanced Columns block to your post or page
 
 Add the AB Advanced Columns block to your post or page by using the block inserter button (+) or the forward slash shortcut (on a new line you can type "/" and then start typing to add blocks). You can also find the block by searching for "advanced," "columns," and "layout." 
 
-![Column Selector](https://d1c0hjomoutdrw.cloudfront.net/items/2F053s2A3U1w2i2x133R/ab-doc-column-selector.jpg)
+![Column Selector](https://atomicblocks.com/wp-content/uploads/2019/07/ab-doc-column-selector.jpg)
 
 Once added, you will be presented with the option to choose how many columns you want to add, between one and six columns. If you choose two, three, or four columns, you'll have the option to choose between different layouts available for those columns. There are no additional column layouts for the one, five, or six column layouts.
 
@@ -20,7 +20,7 @@ After you've selected your column number and layout, your columns will be added 
 
 Selecting the column wrapper and individual columns to adjust settings can be a little tricky because the WordPress block editing UI is still undergoing improvements, however, you can easily select exactly which column you want to adjust by using the Block Navigation button.
 
-![Block Navigation](https://d1c0hjomoutdrw.cloudfront.net/items/3S3i1M2x0N0B430t2T30/ab-doc-block-navigation.jpg)
+![Block Navigation](https://atomicblocks.com/wp-content/uploads/2019/07/ab-doc-block-navigation.jpg)
 
 ## Adjusting Advanced Column block settings
 
@@ -46,4 +46,4 @@ Each individual column also has a set of settings that can be adjusted.
 - **Color** - Change the background color and text color of each individual column.
 - **Vertical Alignment** - When an individual column is selected, the toolbar will display vertical alignment options that let you vertically align the column to the top, center, or bottom of the container. This is helpful when you want your column content to be vertically aligned together. 
 
-![Vertical Alignment](https://d1c0hjomoutdrw.cloudfront.net/items/280Q3U3H1c2q042I0p3o/ab-doc-column-vertical.jpg)
+![Vertical Alignment](https://atomicblocks.com/wp-content/uploads/2019/07/ab-doc-column-vertical.jpg)

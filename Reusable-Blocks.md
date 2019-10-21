@@ -4,4 +4,4 @@ Unfortunately, working with reusable blocks isn't very intuitive at the moment. 
 
 ![atomic blocks reusable blocks tab](https://atomicblocks.com/wp-content/uploads/2019/10/ab-reusable-tab.jpg)
 
-To save a block as a reusable block, select the block and click the More Options button (vertical dots) and choose **Add to Reusable Blocks**. You will be prompted to name the block and then you can save it. Once saved, you will see your reusable block in the Reusable Blocks tab, as seen in the screenshot above.
+To save a block as a reusable block, select the block and click the More Options button (vertical dots) and choose **Add to Reusable Blocks**. You will be prompted to name the block and then you can save it. Once saved, you will see your reusable block in the Reusable Blocks tab, as seen in the screenshot above. From there, you can insert and modify your reusable block as needed.

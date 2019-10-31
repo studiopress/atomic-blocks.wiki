@@ -81,3 +81,15 @@ Now comes the tricky part.
 - Convert all the `"` characters to `\"` *except* for the first and last ones that enclose the entire line of code.
 
 That's it. Save your custom code, load up the Layout Library, and use your custom Section or Layout.
+
+## Removing Sections and Layouts from the Library
+You can remove Sections and Layouts that have been registered with the Library.
+
+#### Code example for removing a layout
+```php
+function yourprefix_remove_layouts() {
+	atomic_blocks_unregister_layout_component( 'layout', 'ab_layout_business_1' );
+}
+add_action( 'plugins_loaded', 'yourprefix_remove_layouts', 12 );
+```
+The function `atomic_blocks_unregister_layout_component()` takes two parameters: the component type and the components unique key. Supported component types are: `layout` and `section`.

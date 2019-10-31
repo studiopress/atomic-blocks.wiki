@@ -92,4 +92,4 @@ function yourprefix_remove_layouts() {
 }
 add_action( 'plugins_loaded', 'yourprefix_remove_layouts', 12 );
 ```
-The function `atomic_blocks_unregister_layout_component()` takes two parameters: the component type and the components unique key. Supported component types are: `layout` and `section`.
+The function `atomic_blocks_unregister_layout_component()` takes two parameters: the component type and the component's unique key. Supported component types are: `layout` and `section`. The component key is the `key` used when the component was registered.

@@ -1,1 +1,1 @@
-Coming soon.
+Welcome to the Atomic Blocks documentation. Use the page navigation on the right to browse the plugin docs.

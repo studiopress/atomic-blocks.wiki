@@ -56,7 +56,7 @@ function my_custom_section() {
 		]
 	);
 }
-add_action( 'plugins_loaded', 'my_custom_section' );
+add_action( 'plugins_loaded', 'my_custom_section', 12 );
 ```
 #### Required data for creating custom Sections and Layouts
 The following data is required:

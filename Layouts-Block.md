@@ -93,3 +93,74 @@ function yourprefix_remove_layouts() {
 add_action( 'plugins_loaded', 'yourprefix_remove_layouts', 12 );
 ```
 The function `atomic_blocks_unregister_layout_component()` takes two parameters: the component type and the component's unique key. Supported component types are: `layout` and `section`. The component key is the `key` used when the component was registered.
+
+### Blocks included in Atomic Blocks and Atomic Blocks Pro
+**Title:** AB Device Mockup  
+**Name:** `atomic-blocks/ab-devices`  
+
+**Title:** AB Testimonial  
+**Name:** `atomic-blocks/ab-testimonial`  
+
+**Title:** AB Profile Box  
+**Name:** `atomic-blocks/ab-profile-box`  
+
+**Title:** AB Notice  
+**Name:** `atomic-blocks/ab-notice`  
+
+**Title:** AB Drop Cap  
+**Name:** `atomic-blocks/ab-drop-cap`  
+
+**Title:** AB Button  
+**Name:** `atomic-blocks/ab-button`  
+
+**Title:** AB Spacer  
+**Name:** `atomic-blocks/ab-spacer`  
+
+**Title:** AB Accordion  
+**Name:** `atomic-blocks/ab-accordion`  
+
+**Title:** AB Call To Action  
+**Name:** `atomic-blocks/ab-cta`  
+
+**Title:** AB Sharing  
+**Name:** `atomic-blocks/ab-sharing`  
+
+**Title:** AB Post and Page Grid  
+**Name:** `atomic-blocks/ab-post-grid`  
+
+**Title:** AB Container  
+**Name:** `atomic-blocks/ab-container`  
+
+**Title:** AB Pricing  
+**Name:** `atomic-blocks/ab-pricing`  
+
+**Title:** AB Pricing Column  
+**Name:** `atomic-blocks/ab-pricing-table`  
+
+**Title:** Product Price  
+**Name:** `atomic-blocks/ab-pricing-table-price`  
+
+**Title:** Product Features  
+**Name:** `atomic-blocks/ab-pricing-table-features`  
+
+**Title:** Product Title  
+**Name:** `atomic-blocks/ab-pricing-table-title`  
+
+**Title:** Product Subtitle  
+**Name:** `atomic-blocks/ab-pricing-table-subtitle`  
+
+**Title:** Product Button  
+**Name:** `atomic-blocks/ab-pricing-table-button`  
+
+**Title:** Email newsletter  
+**Name:** `atomic-blocks/newsletter`  
+
+**Title:** AB Advanced Columns  
+**Name:** `atomic-blocks/ab-columns`  
+
+**Title:** AB Advanced Column  
+**Name:** `atomic-blocks/ab-column`  
+
+**Title:** AB Layouts  
+**Name:** `atomic-blocks/ab-layouts`
+

@@ -83,16 +83,15 @@ Now comes the tricky part.
 That's it. Save your custom code, load up the Layout Library, and use your custom Section or Layout.
 
 ## Removing Sections and Layouts from the Library
-You can remove Sections and Layouts that have been registered with the Library.
+You can remove Sections and Layouts that have been registered with the Library. Worded another way, you can create a whitelist of allowed layouts, to give you and your clients more control over the editing and branding experience.
 
-#### Code example for removing a layout
+#### Code example for controlling which layouts are shown in the Library
 ```php
-function yourprefix_remove_layouts() {
-	atomic_blocks_unregister_layout_component( 'layout', 'ab_layout_business_1' );
-}
-add_action( 'plugins_loaded', 'yourprefix_remove_layouts', 12 );
+add_filter( 'atomic_blocks_allowed_layout_components', function( $layouts ) {
+	// Return an array of unique section/layout keys that are allowed, or unset existing ones in the $layouts array.
+	return [ 'ab_layout_business_1', 'ab_layout_service_1', 'ab_layout_contact', 'ab_section_service_4' ];
+});
 ```
-The function `atomic_blocks_unregister_layout_component()` takes two parameters: the component type and the component's unique key. Supported component types are: `layout` and `section`. The component key is the `key` used when the component was registered.
 
 ### Blocks included in Atomic Blocks and Atomic Blocks Pro
 **Title:** AB Device Mockup  

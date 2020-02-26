@@ -8,7 +8,9 @@ Visit the **Portfolio Items** link in the WordPress admin menu and click **Add N
 
 To ensure your portfolio grid displays properly, be sure to add a featured image. This image will be used to represent your portfolio item.
 
-## Adjusting Post Grid block settings
+## Adjusting Portfolio block settings
+
+![](https://p199.p4.n0.cdn.getcloudapp.com/items/WnuNNO5Q/Image+2020-02-26+at+2.10.53+PM.png)
 
 Once you've finished creating your portfolio items, you can use the Portfolio block to display a portfolio grid on any post or page. Use the block inserter and search for the AB Portfolio block and add it to your page to get started. The Portfolio block comes with several handy settings to help you quickly customize the grid match your site's content. 
 

@@ -1,3 +1,5 @@
+## Atomic Blocks Pro portfolio block
+
 The portfolio block lets you show off your latest work with a dedicated portfolio project grid. Using a dedicated custom post type, you can create unique portfolio pages complete with title, text, images, galleries and videos, and display those pages in a customizable grid. 
 
 ## Create a portfolio item
